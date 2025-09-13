@@ -8,7 +8,7 @@ Then i started to realize that hashtag weren’t always accurate or innocennt: f
 
 This make think how delicate it is to trust systems that classify information labels behind them are not precise or faair.
 
-In this tiny project and reflexion I experimented with a classic dataset: the *Iris* flowers.  
+In this tiny project and reflection I experimented with a classic dataset: the *Iris* flowers.  
 
 - First, I trained a simple model that learned to classify flowers correctly.  
   With clean labels, the model achieved *100% accuracy*.  
@@ -19,7 +19,7 @@ Here is the experiment result:
 
 ![Graph](graph.png)
 
-Tiny relexion:
+Tiny reflection:
 
 Labels are the fundation of how IA "understands" the wordl. 
 if labels are wrong , the outcomes will also be wrong.
